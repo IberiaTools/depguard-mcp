@@ -1,0 +1,17 @@
+{
+  "name": "DepGuard MCP Supply-Chain Audit",
+  "nodes": [
+    {
+      "name": "Run DepGuard MCP",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/iberiatools~depguard-mcp/run-sync-get-dataset-items",
+        "sendBody": true,
+        "jsonBody": "={{ { manifestFilename: 'package-lock.json', manifestContent: $json.lockfileText, includeMaintenanceScore: true, maxPackages: 200 } }}"
+      }
+    }
+  ],
+  "connections": {}
+}
