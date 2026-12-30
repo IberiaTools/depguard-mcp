@@ -1,0 +1,10 @@
+{
+  "packages": [
+    { "name": "zod", "version": "3.23.8", "ecosystem": "npm", "license": "MIT" },
+    { "name": "requests", "version": "2.32.3", "ecosystem": "PyPI", "license": "Apache-2.0" },
+    { "name": "sspl-db-driver", "version": "1.2.0", "ecosystem": "npm", "license": "SSPL-1.0" }
+  ],
+  "includeMaintenanceScore": true,
+  "maxPackages": 100,
+  "offlineMockMode": true
+}
