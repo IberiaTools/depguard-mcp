@@ -1,5 +1,7 @@
 # DepGuard MCP — Supply-Chain License, KEV & EU CRA Auditor
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-iberiatools-depguard-mcp-1dd20fa3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-iberiatools-depguard-mcp-1dd20fa3)
+
 **Run on Apify Store:** [https://apify.com/iberiatools/depguard-mcp](https://apify.com/iberiatools/depguard-mcp)
 **1-Click AI Agent Endpoint:** [https://mcp.apify.com/?tools=iberiatools/depguard-mcp](https://mcp.apify.com/?tools=iberiatools/depguard-mcp)
 **Full Audit Guide:** [IberiaTools Hub — EU CRA Dependency Audit](https://iberiatools-hub.iberiatools.workers.dev/eu-cra-dependency-audit)
